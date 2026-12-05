@@ -57,12 +57,12 @@ All of these run on hardware I own, at [kaicorplabs.com](https://kaicorplabs.com
 ### Latest releases
 
 <!-- releases:start -->
+- **[kaicorp-account](https://github.com/Ulzuhan/kaicorp-account)** [v0.9.0](https://github.com/Ulzuhan/kaicorp-account/releases/tag/v0.9.0) · Dec 5, 2026
 - **[linkup](https://github.com/Ulzuhan/linkup)** [v0.8.6](https://github.com/Ulzuhan/linkup/releases/tag/v0.8.6) · Dec 4, 2026
 - **[tabup](https://github.com/Ulzuhan/tabup)** [v0.8.4](https://github.com/Ulzuhan/tabup/releases/tag/v0.8.4) · Dec 4, 2026
 - **[qr-forge](https://github.com/Ulzuhan/qr-forge)** [v0.7.7](https://github.com/Ulzuhan/qr-forge/releases/tag/v0.7.7) · Dec 4, 2026
 - **[pixelforge](https://github.com/Ulzuhan/pixelforge)** [v0.9.3](https://github.com/Ulzuhan/pixelforge/releases/tag/v0.9.3) · Dec 4, 2026
 - **[secretdrop](https://github.com/Ulzuhan/secretdrop)** [v0.9.5](https://github.com/Ulzuhan/secretdrop/releases/tag/v0.9.5) · Dec 4, 2026
-- **[docdrop](https://github.com/Ulzuhan/docdrop)** [v3.1.5](https://github.com/Ulzuhan/docdrop/releases/tag/v3.1.5) · Dec 4, 2026
 <!-- releases:end -->
 
 <sub>Updated every six hours by [a workflow](.github/workflows/releases.yml).</sub>
