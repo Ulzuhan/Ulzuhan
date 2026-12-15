@@ -57,12 +57,12 @@ All of these run on hardware I own, at [kaicorplabs.com](https://kaicorplabs.com
 ### Latest releases
 
 <!-- releases:start -->
-- **[secretdrop](https://github.com/Ulzuhan/secretdrop)** [v0.9.9](https://github.com/Ulzuhan/secretdrop/releases/tag/v0.9.9) · Dec 14, 2026
-- **[docdrop](https://github.com/Ulzuhan/docdrop)** [v3.3.0](https://github.com/Ulzuhan/docdrop/releases/tag/v3.3.0) · Dec 14, 2026
-- **[linkup](https://github.com/Ulzuhan/linkup)** [v0.8.10](https://github.com/Ulzuhan/linkup/releases/tag/v0.8.10) · Dec 14, 2026
-- **[tabup](https://github.com/Ulzuhan/tabup)** [v0.8.7](https://github.com/Ulzuhan/tabup/releases/tag/v0.8.7) · Dec 14, 2026
-- **[pixelforge](https://github.com/Ulzuhan/pixelforge)** [v0.9.7](https://github.com/Ulzuhan/pixelforge/releases/tag/v0.9.7) · Dec 14, 2026
-- **[qr-forge](https://github.com/Ulzuhan/qr-forge)** [v0.7.10](https://github.com/Ulzuhan/qr-forge/releases/tag/v0.7.10) · Dec 14, 2026
+- **[tabup](https://github.com/Ulzuhan/tabup)** [v0.9.1](https://github.com/Ulzuhan/tabup/releases/tag/v0.9.1) · Dec 15, 2026
+- **[secretdrop](https://github.com/Ulzuhan/secretdrop)** [v0.9.10](https://github.com/Ulzuhan/secretdrop/releases/tag/v0.9.10) · Dec 15, 2026
+- **[pixelforge](https://github.com/Ulzuhan/pixelforge)** [v0.10.1](https://github.com/Ulzuhan/pixelforge/releases/tag/v0.10.1) · Dec 15, 2026
+- **[kaicorp-account](https://github.com/Ulzuhan/kaicorp-account)** [v0.13.1](https://github.com/Ulzuhan/kaicorp-account/releases/tag/v0.13.1) · Dec 15, 2026
+- **[qr-forge](https://github.com/Ulzuhan/qr-forge)** [v0.8.1](https://github.com/Ulzuhan/qr-forge/releases/tag/v0.8.1) · Dec 15, 2026
+- **[linkup](https://github.com/Ulzuhan/linkup)** [v0.9.1](https://github.com/Ulzuhan/linkup/releases/tag/v0.9.1) · Dec 15, 2026
 <!-- releases:end -->
 
 <sub>Updated every six hours by [a workflow](.github/workflows/releases.yml).</sub>
