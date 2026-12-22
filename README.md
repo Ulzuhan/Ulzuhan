@@ -57,7 +57,7 @@ All of these run on hardware I own, at [kaicorplabs.com](https://kaicorplabs.com
 ### Latest releases
 
 <!-- releases:start -->
-- **[qr-forge](https://github.com/Ulzuhan/qr-forge)** [v0.10.0](https://github.com/Ulzuhan/qr-forge/releases/tag/v0.10.0) · Dec 21, 2026
+- **[qr-forge](https://github.com/Ulzuhan/qr-forge)** [v0.12.0](https://github.com/Ulzuhan/qr-forge/releases/tag/v0.12.0) · Dec 22, 2026
 - **[secretdrop](https://github.com/Ulzuhan/secretdrop)** [v0.9.18](https://github.com/Ulzuhan/secretdrop/releases/tag/v0.9.18) · Dec 21, 2026
 - **[tabup](https://github.com/Ulzuhan/tabup)** [v0.9.4](https://github.com/Ulzuhan/tabup/releases/tag/v0.9.4) · Dec 21, 2026
 - **[pixelforge](https://github.com/Ulzuhan/pixelforge)** [v0.12.2](https://github.com/Ulzuhan/pixelforge/releases/tag/v0.12.2) · Dec 21, 2026
