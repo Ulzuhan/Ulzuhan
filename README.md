@@ -59,11 +59,11 @@ I co-founded [Hesperia Labs](https://hesperialabs.com), where we deploy AI syste
 ### Latest releases
 
 <!-- releases:start -->
+- **[tabup](https://github.com/Ulzuhan/tabup)** [v0.10.0](https://github.com/Ulzuhan/tabup/releases/tag/v0.10.0) · Dec 23, 2026
+- **[qr-forge](https://github.com/Ulzuhan/qr-forge)** [v0.14.0](https://github.com/Ulzuhan/qr-forge/releases/tag/v0.14.0) · Dec 23, 2026
+- **[linkup](https://github.com/Ulzuhan/linkup)** [v0.14.0](https://github.com/Ulzuhan/linkup/releases/tag/v0.14.0) · Dec 23, 2026
 - **[pixelforge](https://github.com/Ulzuhan/pixelforge)** [v0.12.4](https://github.com/Ulzuhan/pixelforge/releases/tag/v0.12.4) · Dec 23, 2026
-- **[linkup](https://github.com/Ulzuhan/linkup)** [v0.13.3](https://github.com/Ulzuhan/linkup/releases/tag/v0.13.3) · Dec 23, 2026
 - **[secretdrop](https://github.com/Ulzuhan/secretdrop)** [v0.9.19](https://github.com/Ulzuhan/secretdrop/releases/tag/v0.9.19) · Dec 23, 2026
-- **[tabup](https://github.com/Ulzuhan/tabup)** [v0.9.6](https://github.com/Ulzuhan/tabup/releases/tag/v0.9.6) · Dec 23, 2026
-- **[qr-forge](https://github.com/Ulzuhan/qr-forge)** [v0.12.1](https://github.com/Ulzuhan/qr-forge/releases/tag/v0.12.1) · Dec 23, 2026
 - **[docdrop](https://github.com/Ulzuhan/docdrop)** [v3.6.4](https://github.com/Ulzuhan/docdrop/releases/tag/v3.6.4) · Dec 23, 2026
 <!-- releases:end -->
 
