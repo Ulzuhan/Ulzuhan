@@ -23,7 +23,6 @@ REPOS = [
     "arveil",
     "docdrop",
     "secretdrop",
-    "signdrop",
     "tabup",
     "qr-forge",
     "linkup",

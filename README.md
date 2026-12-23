@@ -42,11 +42,13 @@ I co-founded [Hesperia Labs](https://hesperialabs.com), where we deploy AI syste
   <sub>Go, React · chunked AES-256-GCM · single binary on the Go standard library</sub>
 - **[secretdrop](https://github.com/Ulzuhan/secretdrop)** · One-time links for passwords and keys that burn after the first view.  
   <sub>Go, React · the key never reaches the server · crash-safe burn</sub>
-- **[signdrop](https://github.com/Ulzuhan/signdrop)** · Sign and verify PDFs in the browser, with signatures Acrobat accepts.  
-  <sub>TypeScript · PAdES with RFC 3161 timestamps · verified against 29 EU trusted lists</sub>
-- Also: [tabup](https://github.com/Ulzuhan/tabup) (shared expenses) · [qr-forge](https://github.com/Ulzuhan/qr-forge) (editable QR codes) · [linkup](https://github.com/Ulzuhan/linkup) (URL shortener without tracking) · [pixelforge](https://github.com/Ulzuhan/pixelforge) (local background removal) · [kaicorp-account](https://github.com/Ulzuhan/kaicorp-account) (one sign-in for all of them)
+- [tabup](https://github.com/Ulzuhan/tabup) (shared expenses) · [qr-forge](https://github.com/Ulzuhan/qr-forge) (editable QR codes) · [linkup](https://github.com/Ulzuhan/linkup) (URL shortener without tracking) · [pixelforge](https://github.com/Ulzuhan/pixelforge) (local background removal) · [kaicorp-account](https://github.com/Ulzuhan/kaicorp-account) (shared sign-in for the hosted tools)
 
-All of these run on hardware I own, at [kaicorplabs.com](https://kaicorplabs.com).
+**Hosted at [KaiCorp Labs](https://kaicorplabs.com/projects/)**
+
+- Sharing and links · [DocDrop](https://kaicorplabs.com/projects/docdrop/) · [SecretDrop](https://kaicorplabs.com/projects/secretdrop/) · [LinkUp](https://kaicorplabs.com/projects/linkup/) · [QR-Forge](https://kaicorplabs.com/projects/qr-forge/)
+- Images, uptime and games · [PixelForge](https://kaicorplabs.com/projects/pixelforge/) · [StatusDrop](https://kaicorplabs.com/projects/statusdrop/) · [OneLeft](https://kaicorplabs.com/projects/oneleft/)
+- Group trips · [TabUp](https://kaicorplabs.com/projects/tabup/) · [TripPanel](https://kaicorplabs.com/projects/trippanel/) (preview)
 
 ### Apps
 
